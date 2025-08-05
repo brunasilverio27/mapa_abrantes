@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cae286f8f8193ae5ab335cb04a91f712 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cae286f8f8193ae5ab335cb04a91f712" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cae286f8f8193ae5ab335cb04a91f712 = L.map(
+                "map_cae286f8f8193ae5ab335cb04a91f712",
+                {
+                    center: [39.47, -8.19],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_02ec72aedf067611f445b123189a1921 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_cae286f8f8193ae5ab335cb04a91f712);
+        
+    
+            var marker_cluster_078667cb2573e0205261a1f7dd47152a = L.markerClusterGroup(
+                {}
+            );
+            map_cae286f8f8193ae5ab335cb04a91f712.addLayer(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var marker_cf7eed6af89d3a8dd2256488df1f1fdd = L.marker(
+                [39.4706, -8.1905],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_a20c47e6a314911148334fe46abeadc9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_cf7eed6af89d3a8dd2256488df1f1fdd.setIcon(icon_a20c47e6a314911148334fe46abeadc9);
+        
+    
+        var popup_02f6a650e1200aa04da9a4ecd00c3fbc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_18a73c5aa4eab0fe4ad8146c38db916a = $(`<div id="html_18a73c5aa4eab0fe4ad8146c38db916a" style="width: 100.0%; height: 100.0%;">1. Hitachi ASTEMO Abrantes, S.A.</div>`)[0];
+            popup_02f6a650e1200aa04da9a4ecd00c3fbc.setContent(html_18a73c5aa4eab0fe4ad8146c38db916a);
+        
+
+        marker_cf7eed6af89d3a8dd2256488df1f1fdd.bindPopup(popup_02f6a650e1200aa04da9a4ecd00c3fbc)
+        ;
+
+        
+    
+    
+            marker_cf7eed6af89d3a8dd2256488df1f1fdd.bindTooltip(
+                `<div>
+                     1. Hitachi ASTEMO Abrantes, S.A.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9fe3f9f874dd115fc17c442c8d6b84ce = L.marker(
+                [39.4715, -8.1907],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_b39ce0f586fd2bf765d569c0d1c6b570 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9fe3f9f874dd115fc17c442c8d6b84ce.setIcon(icon_b39ce0f586fd2bf765d569c0d1c6b570);
+        
+    
+        var popup_048bb95bbadeee8986a5b785fb8bde05 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_200325707a3ded9822eabe0aa0aa45ec = $(`<div id="html_200325707a3ded9822eabe0aa0aa45ec" style="width: 100.0%; height: 100.0%;">2. Silva & Dias – Indústrias Alimentares</div>`)[0];
+            popup_048bb95bbadeee8986a5b785fb8bde05.setContent(html_200325707a3ded9822eabe0aa0aa45ec);
+        
+
+        marker_9fe3f9f874dd115fc17c442c8d6b84ce.bindPopup(popup_048bb95bbadeee8986a5b785fb8bde05)
+        ;
+
+        
+    
+    
+            marker_9fe3f9f874dd115fc17c442c8d6b84ce.bindTooltip(
+                `<div>
+                     2. Silva & Dias – Indústrias Alimentares
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2ad01a85967711d85a7e51d0723f9f76 = L.marker(
+                [39.4722, -8.191],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_0da98967ac97f304c5f90048b322021d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2ad01a85967711d85a7e51d0723f9f76.setIcon(icon_0da98967ac97f304c5f90048b322021d);
+        
+    
+        var popup_b5e228aacba2f9ec7f692a510d5d46cd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d2567305db9472c5b74198d01043277a = $(`<div id="html_d2567305db9472c5b74198d01043277a" style="width: 100.0%; height: 100.0%;">3. MOMTech</div>`)[0];
+            popup_b5e228aacba2f9ec7f692a510d5d46cd.setContent(html_d2567305db9472c5b74198d01043277a);
+        
+
+        marker_2ad01a85967711d85a7e51d0723f9f76.bindPopup(popup_b5e228aacba2f9ec7f692a510d5d46cd)
+        ;
+
+        
+    
+    
+            marker_2ad01a85967711d85a7e51d0723f9f76.bindTooltip(
+                `<div>
+                     3. MOMTech
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_544395156b37c723d6ecd55478275339 = L.marker(
+                [39.4679, -8.1895],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_0d964a34b58dc775b7a58946d07d23cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_544395156b37c723d6ecd55478275339.setIcon(icon_0d964a34b58dc775b7a58946d07d23cf);
+        
+    
+        var popup_a63dab5a9f16c59cb4393d79df318ca2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b5dcef451e5f027dffe74eed76341614 = $(`<div id="html_b5dcef451e5f027dffe74eed76341614" style="width: 100.0%; height: 100.0%;">4. RSA – Reciclagem de Sucatas Abrantina, S.A.</div>`)[0];
+            popup_a63dab5a9f16c59cb4393d79df318ca2.setContent(html_b5dcef451e5f027dffe74eed76341614);
+        
+
+        marker_544395156b37c723d6ecd55478275339.bindPopup(popup_a63dab5a9f16c59cb4393d79df318ca2)
+        ;
+
+        
+    
+    
+            marker_544395156b37c723d6ecd55478275339.bindTooltip(
+                `<div>
+                     4. RSA – Reciclagem de Sucatas Abrantina, S.A.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_947d009ee151144ffee7ac3717c83009 = L.marker(
+                [39.47, -8.1902],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_ef07f2a5bc6a09f95c26067c63f54d41 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_947d009ee151144ffee7ac3717c83009.setIcon(icon_ef07f2a5bc6a09f95c26067c63f54d41);
+        
+    
+        var popup_56b83d89a78bd71ba946cd29614b230d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9eea143a696686c7e76b121c2feca7df = $(`<div id="html_9eea143a696686c7e76b121c2feca7df" style="width: 100.0%; height: 100.0%;">5. Abrancogelados – Produtos Alimentares, Lda.</div>`)[0];
+            popup_56b83d89a78bd71ba946cd29614b230d.setContent(html_9eea143a696686c7e76b121c2feca7df);
+        
+
+        marker_947d009ee151144ffee7ac3717c83009.bindPopup(popup_56b83d89a78bd71ba946cd29614b230d)
+        ;
+
+        
+    
+    
+            marker_947d009ee151144ffee7ac3717c83009.bindTooltip(
+                `<div>
+                     5. Abrancogelados – Produtos Alimentares, Lda.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e1f378fe2e61cdd91274a4f45a708fc6 = L.marker(
+                [39.4603, -8.1867],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_ab9731eca8bc4ca467d5f119e4280834 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e1f378fe2e61cdd91274a4f45a708fc6.setIcon(icon_ab9731eca8bc4ca467d5f119e4280834);
+        
+    
+        var popup_02685838ee7d9084e621b752a985483f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_adb2591943507ad36194ad500bc3e09e = $(`<div id="html_adb2591943507ad36194ad500bc3e09e" style="width: 100.0%; height: 100.0%;">6. Mitsubishi Fuso Truck Europe</div>`)[0];
+            popup_02685838ee7d9084e621b752a985483f.setContent(html_adb2591943507ad36194ad500bc3e09e);
+        
+
+        marker_e1f378fe2e61cdd91274a4f45a708fc6.bindPopup(popup_02685838ee7d9084e621b752a985483f)
+        ;
+
+        
+    
+    
+            marker_e1f378fe2e61cdd91274a4f45a708fc6.bindTooltip(
+                `<div>
+                     6. Mitsubishi Fuso Truck Europe
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d4dec1df8920e43bfbb95aa1522e2666 = L.marker(
+                [39.465, -8.1925],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_7d8a278161b8e10fdc410c57e31d05c9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d4dec1df8920e43bfbb95aa1522e2666.setIcon(icon_7d8a278161b8e10fdc410c57e31d05c9);
+        
+    
+        var popup_218a332b7835126d715a87efb6a73f90 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb14ac355337bed7d9d92a6985e9b503 = $(`<div id="html_fb14ac355337bed7d9d92a6985e9b503" style="width: 100.0%; height: 100.0%;">7. Superabrantes – Supermercados, Lda.</div>`)[0];
+            popup_218a332b7835126d715a87efb6a73f90.setContent(html_fb14ac355337bed7d9d92a6985e9b503);
+        
+
+        marker_d4dec1df8920e43bfbb95aa1522e2666.bindPopup(popup_218a332b7835126d715a87efb6a73f90)
+        ;
+
+        
+    
+    
+            marker_d4dec1df8920e43bfbb95aa1522e2666.bindTooltip(
+                `<div>
+                     7. Superabrantes – Supermercados, Lda.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2c5baf370573be89293fda455e8eac4c = L.marker(
+                [39.4708, -8.1911],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_9382cd88930fc70e745ea99d466b5dd9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2c5baf370573be89293fda455e8eac4c.setIcon(icon_9382cd88930fc70e745ea99d466b5dd9);
+        
+    
+        var popup_d9f95e5d0a6fec4969160fa31485e4d6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dd62f6c5fc534ac143b6872b3be5dc37 = $(`<div id="html_dd62f6c5fc534ac143b6872b3be5dc37" style="width: 100.0%; height: 100.0%;">8. Confortubo</div>`)[0];
+            popup_d9f95e5d0a6fec4969160fa31485e4d6.setContent(html_dd62f6c5fc534ac143b6872b3be5dc37);
+        
+
+        marker_2c5baf370573be89293fda455e8eac4c.bindPopup(popup_d9f95e5d0a6fec4969160fa31485e4d6)
+        ;
+
+        
+    
+    
+            marker_2c5baf370573be89293fda455e8eac4c.bindTooltip(
+                `<div>
+                     8. Confortubo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d13456203b0bac78a11327c4e60e2555 = L.marker(
+                [39.4711, -8.1915],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_5d031ff6ff68ff133506f7c5707ebb74 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d13456203b0bac78a11327c4e60e2555.setIcon(icon_5d031ff6ff68ff133506f7c5707ebb74);
+        
+    
+        var popup_0086c812b306324cbb50150a8f23791e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_09546ccd649d2d058f53ca8187163a76 = $(`<div id="html_09546ccd649d2d058f53ca8187163a76" style="width: 100.0%; height: 100.0%;">9. Vieira Alves – Metalomecânica</div>`)[0];
+            popup_0086c812b306324cbb50150a8f23791e.setContent(html_09546ccd649d2d058f53ca8187163a76);
+        
+
+        marker_d13456203b0bac78a11327c4e60e2555.bindPopup(popup_0086c812b306324cbb50150a8f23791e)
+        ;
+
+        
+    
+    
+            marker_d13456203b0bac78a11327c4e60e2555.bindTooltip(
+                `<div>
+                     9. Vieira Alves – Metalomecânica
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_905632f2b3732e60584a1b4824d77d45 = L.marker(
+                [39.4713, -8.1918],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_c06673fb6756aad12b7d025b1a6b44bf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_905632f2b3732e60584a1b4824d77d45.setIcon(icon_c06673fb6756aad12b7d025b1a6b44bf);
+        
+    
+        var popup_7ff5897517afdc5ad847be20d67c9df7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_645bf483bafa67a48a42561e5bc12051 = $(`<div id="html_645bf483bafa67a48a42561e5bc12051" style="width: 100.0%; height: 100.0%;">10. Clarex – Produtos Químicos de Manutenção Industrial</div>`)[0];
+            popup_7ff5897517afdc5ad847be20d67c9df7.setContent(html_645bf483bafa67a48a42561e5bc12051);
+        
+
+        marker_905632f2b3732e60584a1b4824d77d45.bindPopup(popup_7ff5897517afdc5ad847be20d67c9df7)
+        ;
+
+        
+    
+    
+            marker_905632f2b3732e60584a1b4824d77d45.bindTooltip(
+                `<div>
+                     10. Clarex – Produtos Químicos de Manutenção Industrial
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e12d8b30b5c5fbdfeaba04aa723963c6 = L.marker(
+                [39.4709, -8.1913],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_a4f37bf2049b946fa1c0dab17d699528 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e12d8b30b5c5fbdfeaba04aa723963c6.setIcon(icon_a4f37bf2049b946fa1c0dab17d699528);
+        
+    
+        var popup_7a0cc53aa407deef7d69324c7f7039bf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d98a058ec47d4663cf4c6b679a4c1f4c = $(`<div id="html_d98a058ec47d4663cf4c6b679a4c1f4c" style="width: 100.0%; height: 100.0%;">11. Recy-Top – Reciclagem de Plásticos, Lda.</div>`)[0];
+            popup_7a0cc53aa407deef7d69324c7f7039bf.setContent(html_d98a058ec47d4663cf4c6b679a4c1f4c);
+        
+
+        marker_e12d8b30b5c5fbdfeaba04aa723963c6.bindPopup(popup_7a0cc53aa407deef7d69324c7f7039bf)
+        ;
+
+        
+    
+    
+            marker_e12d8b30b5c5fbdfeaba04aa723963c6.bindTooltip(
+                `<div>
+                     11. Recy-Top – Reciclagem de Plásticos, Lda.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8f02c7ac14dbac5aeda39dea1014c647 = L.marker(
+                [39.468, -8.1897],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_788801d17dca89eb0cf8f3c226cd918d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8f02c7ac14dbac5aeda39dea1014c647.setIcon(icon_788801d17dca89eb0cf8f3c226cd918d);
+        
+    
+        var popup_25b4a6fbeb26ca02b4f74931ba987423 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_22724538ad7d4b0053bdbeedde630d56 = $(`<div id="html_22724538ad7d4b0053bdbeedde630d56" style="width: 100.0%; height: 100.0%;">12. Jorgel – Produtos Congelados e Alimentares, Lda.</div>`)[0];
+            popup_25b4a6fbeb26ca02b4f74931ba987423.setContent(html_22724538ad7d4b0053bdbeedde630d56);
+        
+
+        marker_8f02c7ac14dbac5aeda39dea1014c647.bindPopup(popup_25b4a6fbeb26ca02b4f74931ba987423)
+        ;
+
+        
+    
+    
+            marker_8f02c7ac14dbac5aeda39dea1014c647.bindTooltip(
+                `<div>
+                     12. Jorgel – Produtos Congelados e Alimentares, Lda.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_af13fdf97813f8b799cfa5b2cc5d26ce = L.marker(
+                [39.4678, -8.1894],
+                {}
+            ).addTo(marker_cluster_078667cb2573e0205261a1f7dd47152a);
+        
+    
+            var icon_0665551664bc6a2c847e3178085b7b1b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_af13fdf97813f8b799cfa5b2cc5d26ce.setIcon(icon_0665551664bc6a2c847e3178085b7b1b);
+        
+    
+        var popup_204918c63c095e698838dde42b220cb0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bc12239ad5c268afadd787eb5727f1e0 = $(`<div id="html_bc12239ad5c268afadd787eb5727f1e0" style="width: 100.0%; height: 100.0%;">13. Friopal – Produtos Alimentares, Lda.</div>`)[0];
+            popup_204918c63c095e698838dde42b220cb0.setContent(html_bc12239ad5c268afadd787eb5727f1e0);
+        
+
+        marker_af13fdf97813f8b799cfa5b2cc5d26ce.bindPopup(popup_204918c63c095e698838dde42b220cb0)
+        ;
+
+        
+    
+    
+            marker_af13fdf97813f8b799cfa5b2cc5d26ce.bindTooltip(
+                `<div>
+                     13. Friopal – Produtos Alimentares, Lda.
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
